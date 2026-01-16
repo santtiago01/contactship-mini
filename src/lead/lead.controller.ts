@@ -4,7 +4,7 @@ import { InjectQueue } from '@nestjs/bull';
 import type { Queue } from 'bull';
 import { CreateLeadDto } from './dto/create-lead.dto';
 
-@Controller('create-lead')
+@Controller('leads')
 export class LeadController {
   constructor(
     private readonly leadService: LeadService,
